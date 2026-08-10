@@ -1,6 +1,8 @@
-def saudacao(msg):
-    return msg
+def saudacao(msg, nome):
+    return f'{msg}, {nome}!'
 
+def executar(funcao, texto):
+    return funcao(texto)
 
-v = saudacao("Olá, seja bem-vindo ao curso!")
+v = executar(saudacao, "Olá, seja bem-vindo ao curso!", "Alice!")
 print(v)
